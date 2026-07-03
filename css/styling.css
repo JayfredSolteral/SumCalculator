@@ -1,5 +1,9 @@
 body{
+<<<<<<< HEAD
     background-color: rgb(255, 255, 255);
+=======
+   background-color: rgb(255, 255, 255);
+>>>>>>> d4e394b05397531deb2e1e9499f971d75d88cfba
     font-family: Arial, Helvetica, sans-serif;
     display: flex;
     justify-content:center;
@@ -8,29 +12,50 @@ body{
 
 }
 .holder{
+<<<<<<< HEAD
     background-color: skyblue;
     padding: 30px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 10);
     text-align: center;
+=======
+  background-color: skyblue;
+   padding: 30px;
+   border-radius: 10px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 10);
+  text-align: center;
+>>>>>>> d4e394b05397531deb2e1e9499f971d75d88cfba
 }
 label{
     display: block;
     margin-bottom: 5px;
+<<<<<<< HEAD
     color: black;
 
+=======
+   color: black;
+   
+>>>>>>> d4e394b05397531deb2e1e9499f971d75d88cfba
 }
 .inputbox{
     margin-bottom: 5px;
     
 }
 input [type="text"]{
+<<<<<<< HEAD
     width: calc(100%-22px);
     padding: 10px;
     border-radius: 5px;
     border: 1px solid #941313;
     text-align:center; 
 
+=======
+  width: calc(100%-22px);
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #941313;
+  
+>>>>>>> d4e394b05397531deb2e1e9499f971d75d88cfba
 }
 button{
     padding: 10px 10px;
@@ -39,7 +64,11 @@ button{
     color: rgb(255, 253, 253);
     border-radius: 5px;
     font-size: 16px;
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> d4e394b05397531deb2e1e9499f971d75d88cfba
 }
 .btn{
     display: flex;
